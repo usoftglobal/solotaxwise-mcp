@@ -10,8 +10,8 @@
     "./mcp": "./src/mcp.js"
   },
   "bin": {
-    "solotaxwise-mcp": "./bin/cli.js",
-    "solotaxwise": "./bin/cli.js"
+    "solotaxwise-mcp": "bin/cli.js",
+    "solotaxwise": "bin/cli.js"
   },
   "files": [
     "bin",
@@ -40,7 +40,7 @@
   "homepage": "https://solotaxwise.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/usoftglobal/solotaxwise-mcp.git"
+    "url": "git+https://github.com/usoftglobal/solotaxwise-mcp.git"
   },
   "bugs": {
     "url": "https://github.com/usoftglobal/solotaxwise-mcp/issues"

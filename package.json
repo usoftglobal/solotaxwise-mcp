@@ -1,7 +1,7 @@
 {
   "name": "solotaxwise-mcp",
-  "version": "1.0.0",
-  "description": "Open-source CLI & MCP server for SoloTaxWise — US freelancer & indie developer 2026/2027 SE Tax, IRS Form 1040-ES quarterly safe harbor, Section 199A QBI deduction, Solo 401(k) ceilings, and 50-state LLC vs. S-Corp break-even math.",
+  "version": "1.0.1",
+  "description": "Open-source CLI & MCP server for SoloTaxWise \u2014 US freelancer & indie developer 2026/2027 SE Tax, IRS Form 1040-ES quarterly safe harbor, Section 199A QBI deduction, Solo 401(k) ceilings, and 50-state LLC vs. S-Corp break-even math.",
   "license": "MIT",
   "type": "module",
   "main": "./src/engine.js",
@@ -56,5 +56,6 @@
     "test": "node --test",
     "start": "node ./bin/cli.js mcp",
     "cli": "node ./bin/cli.js"
-  }
+  },
+  "mcpName": "io.github.usoftglobal/solotaxwise-mcp"
 }

@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
   "name": "io.github.usoftglobal/solotaxwise-mcp",
-  "description": "US freelancer and indie developer 2026/2027 self-employment tax, quarterly estimated tax safe harbor, QBI deduction, Solo 401(k), and 50-state LLC vs. S-Corp break-even calculator.",
-  "version": "1.0.0",
+  "description": "Model 2026-2027 US LLC vs S-Corp taxes, Schedule SE, QBI 199A, and 51-state LLC fees.",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/usoftglobal/solotaxwise-mcp",
     "source": "github"
@@ -12,7 +12,7 @@
     {
       "registryType": "npm",
       "identifier": "solotaxwise-mcp",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "transport": {
         "type": "stdio"
       }
